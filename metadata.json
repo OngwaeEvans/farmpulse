@@ -1,0 +1,6 @@
+{
+  "name": "FarmPulse",
+  "description": "Production-ready poultry farm management with offline-first capabilities, providing insights into bird health, mortality rates, and feed conversion ratios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
